@@ -1,0 +1,6 @@
+<h2>USERS</h2>
+<ul>
+    @for (user of user$ | async; track user.id){
+        <li>{{user.name}}</li>
+    }
+</ul>
